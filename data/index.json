@@ -37,11 +37,11 @@
     },
     "2026": {
       "min_height": 1689941,
-      "max_height": 1927871,
-      "count": 237881
+      "max_height": 1928306,
+      "count": 238316
     }
   },
   "first_height": 2,
-  "latest_height": 1927871,
-  "total_blocks": 1927820
+  "latest_height": 1928306,
+  "total_blocks": 1928255
 }
